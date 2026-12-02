@@ -4,6 +4,10 @@ Turn a screenshot of a song list into a real Spotify playlist. Upload an image,
 PlaylistSnap reads every title and artist, matches them against Spotify, and
 hands you a playlist — nothing is ever stored.
 
+[![Watch the PlaylistSnap demo](docs/demo.jpg)](docs/demo.mp4)
+
+▶ [Watch the 22-second demo](docs/demo.mp4)
+
 ```
 User uploads a screenshot
         │
